@@ -1,58 +1,86 @@
-# Drug response prediction: first working experiment
+# What Do Drug Response Prediction Models Learn? (Team 11, Project 1)
 
-This is a **pilot**, not the complete experimental design. It evaluates one GDSC2 drug using DepMap protein-coding gene expression with five fixed folds. It deliberately postpones the final LINCS L1000 + target gene panel, drug-target mapping, GNN, SHAP, shuffled nulls, and multi-drug aggregation.
+Final-project code for comparing a dummy mean predictor, Ridge regression and a two-hidden-layer MLP for predicting GDSC2 drug response (LN_IC50) from DepMap gene expression across **132 drugs**, using a fixed **1,066-gene panel** (978 LINCS L1000 landmarks + 88 mapped drug-target genes) and saved five-fold cell-line splits.
 
-## Setup (Mac or Linux)
+Main result (report Table I): mean held-out Spearman 0.534 (Ridge) vs 0.454 (MLP, 5 seeds); R² 0.301 vs 0.072; median paired Spearman difference (MLP − Ridge) −0.080, 95% bootstrap CI [−0.086, −0.065], Wilcoxon p = 2.24 × 10⁻²³.
 
-```bash
-cd drug-response-project
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-```
+## 1. Dependencies
 
-Place these files in `data/raw/`:
-
-- `OmicsExpressionProteinCodingGenesTPMLogp1.csv` (DepMap 24Q4)
-- `Model.csv` (DepMap 24Q4 metadata)
-- `GDSC2_fitted_dose_response_27Oct23.xlsx` (GDSC2 release 8.5)
-
-## Run
+Python 3.11. Tested on ASU Sol (CPU only).
 
 ```bash
-python src/prepare_data.py
-python src/baseline.py
-python src/mlp.py
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt     # numpy, pandas, scipy, scikit-learn, openpyxl, torch, matplotlib
 ```
 
-`prepare_data.py` automatically picks the drug with the most matched cell lines (minimum 300) and writes `data/processed/pilot.npz`, `folds.npy`, and metadata. To choose a drug, run `python src/prepare_data.py --drug trametinib`. To lower the pilot cutoff, add `--min-cells 100`. To use more features, add `--max-genes 2000` (or `--max-genes 0` for all genes, which is more expensive).
-
-Outputs appear in `results/`. `baseline_folds.csv` and `mlp_folds_seed0.csv` can be compared; their folds are identical. Data standardization, Ridge alpha fitting, and MLP validation are confined to training data. **Important:** the MLP uses 15% of the training fold for early stopping, while Ridge uses three-fold CV. Before final paper-grade comparisons, align hyperparameter budgets, define the official gene panel, test five model seeds, and implement remaining proposal requirements.
-
-## Data assumptions
-
-The scripts expect DepMap gene expression rows indexed by ModelID/DepMap_ID, DepMap `Model.csv` with a COSMIC ID column, and GDSC2 with COSMIC_ID, DRUG_ID, DRUG_NAME and LN_IC50. GDSC duplicate drug/cell-line entries are averaged, and ambiguous COSMIC-to-ModelID mappings are excluded. If column names differ, the scripts show the available names so they can be adjusted.
-
-Raw data is **not included** in this ZIP. The code was smoke-tested on synthetic data, but has not been run on your actual DepMap/GDSC downloads.
-
-## ASU Sol: batch jobs
-
-The `jobs/` folder contains 3 CPU-only SLURM jobs (no A100 required for this pilot). Submit using `submit_jobs.sh`. No training is run until the datasets are downloaded.
-
-1. Transfer/extract this project to Sol (for example, `~/drug-response-project`).
-2. Install the environment once on Sol in an interactive/lightwork allocation, not inside every training job:
+On Sol we used a conda env:
 
 ```bash
 module load mamba/latest
-mamba create -y -n drugresponse -c conda-forge python=3.11 numpy pandas scipy scikit-learn openpyxl pytorch-cpu
-source activate drugresponse
-python -c 'import numpy,pandas,sklearn,torch,openpyxl; print("Environment ready")'
+mamba create -y -n drugresponse -c conda-forge python=3.11 numpy pandas scipy scikit-learn openpyxl pytorch-cpu matplotlib
 ```
 
-If `pytorch-cpu` is unavailable from your configured channels, try `pytorch` instead. Confirm `torch` imports before submission.
+## 2. Data access
 
-3. Download the raw datasets on a machine/session that has outbound Internet access with `bash download_data.sh`, or download on your laptop and copy all three files into `data/raw/` on Sol. The script contains externally hosted download links; validate the files after downloading (e.g. CSV header and XLSX file type). Some Sol compute nodes may not have web access.
-4. From the project root: `bash submit_jobs.sh`. It schedules preparation first, then baseline and MLP after preparation succeeds. Logs go in `logs/` and model metrics go in `results/`.
-5. Inspect with `squeue -u "$USER"`, `tail -f logs/prepare_*.out`, or `cat logs/prepare_*.err`.
+**Processed inputs are already in the repo**, so the main result can be reproduced without downloading raw data:
 
-The CPU and time allocations are initial estimates, not guarantees. These jobs run just one pilot drug and one MLP seed; they are not the 170-drug/five-seed/GNN final experiments. If `general/public` is unavailable to your account, adjust the partition/QoS to a permitted combination shown by `sinfo`/ASU RC docs.
+| Path | Contents |
+|---|---|
+| `data/final/drugs/0000.npz … 0131.npz` | Per-drug `X` (cells × 1,066 genes), `y` (LN_IC50), `folds` (saved 5-fold split, seed 0), `genes` |
+| `data/final/runlist.csv` | The 132 eligible drugs (index → label, name, targets, group) |
+| `data/final/drug_manifest.csv`, `target_mapping_review.csv` | All 270 candidate drugs, mapping status, exclusion reasons (138 excluded) |
+| `data/final/gene_panel.csv` | 1,066 panel genes and source (`LINCS` / `target_added`) |
+| `data/final/audit.json`, `string_audit.json` | Data and STRING graph audit counts |
+| `data/final/string_graph.npz` | Real and degree-preserving rewired STRING v12.0 graphs (score ≥ 700) |
+| `results/final/<label>/metrics.csv` | Per-fold, per-seed metrics for each drug |
+| `results/final/per_drug_metrics.csv`, `rq1_summary.json` | Aggregated RQ1 results |
+
+**Raw data** (only needed to rebuild `data/final/` from scratch; not committed because of size):
+
+- DepMap 24Q4: `OmicsExpressionProteinCodingGenesTPMLogp1.csv`, `Model.csv`
+- GDSC2 release 8.5: `GDSC2_fitted_dose_response_27Oct23.xlsx`
+
+`bash download_data.sh` downloads all three into `data/raw/`. `bash download_references.sh` downloads the LINCS landmark list and STRING v12.0 files into `data/reference/` (already committed).
+
+## 3. Reproduce the main result (RQ1)
+
+**A. From committed per-drug outputs (seconds):**
+
+```bash
+python src/summarize_final_rq1.py        # rewrites results/final/rq1_summary.json and per_drug_metrics.csv
+python -c "import sys; sys.path.insert(0, 'src'); import make_final_figures as m; m.rq1()"   # Figs. 1–2
+python src/rq1_extra_analysis.py         # win counts, calibration, Fig. 3 -> results/final/rq1_extra_summary.json
+```
+
+The summary should match the numbers above.
+
+**B. Retrain models for one drug from committed inputs (minutes on CPU):**
+
+```bash
+python src/run_final_models.py --idx 0 --force     # Camptothecin; writes results/final/0000/
+```
+
+Ridge and dummy results are deterministic. MLP results can differ slightly across PyTorch versions/hardware.
+
+**C. Full pipeline on ASU Sol:**
+
+```bash
+bash submit_data.sh                          # build_final_data.py -> data/final/ (needs data/raw/)
+sbatch jobs/02_string_network.sbatch         # build_string_network.py -> string_graph.npz
+bash submit_final_stage.sh models            # 132 drugs, 8 array tasks
+bash submit_final_stage.sh rq1               # summarize_final_rq1.py
+```
+
+## 4. Method summary
+
+- One model set per drug; identical saved folds (`KFold(5, shuffle=True, random_state=0)`) for every model.
+- **Dummy:** training-fold mean.
+- **Ridge:** median imputation + standardization + Ridge; alpha ∈ {0.1, 1, 10, 100, 1000, 10000} chosen by 3-fold CV inside the training fold.
+- **MLP:** two ReLU hidden layers; 4-config grid (128-64 or 64-32 units, lr 1e-3 or 3e-4, weight decay 1e-3 or 1e-2) chosen on a 16% validation split of the training fold; Adam, batch 64, up to 130 epochs, early stopping (patience 14); 5 seeds per fold.
+- Imputation, scaling, alpha, MLP config and early stopping use training cells only.
+- Metrics: held-out Spearman (ranking), RMSE and R² (value accuracy). Cross-drug test: Wilcoxon signed-rank on per-drug MLP − Ridge Spearman; 2,000-resample bootstrap CI on the median difference.
+
+
+## 6. Pilot (Milestone 3)
+
+`src/prepare_data.py`, `src/baseline.py`, `src/mlp.py`, `analyze_pilot.py`, `make_figures.py` and `jobs/01–03_*.sbatch` are the one-drug MG-132 pilot (alphabetical 1,000-gene placeholder panel). Outputs are in `results/*.csv` and `data/processed/`.
