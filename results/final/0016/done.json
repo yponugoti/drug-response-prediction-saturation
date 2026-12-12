@@ -1,0 +1,16 @@
+{
+  "label": "0016",
+  "drug_name": "LGK974",
+  "n_cells": 694,
+  "n_genes": 1066,
+  "folds": 5,
+  "mlp_seeds": 5,
+  "ridge_alphas": [
+    10000.0,
+    1000.0,
+    10000.0,
+    1000.0,
+    1000.0
+  ],
+  "status": "complete"
+}

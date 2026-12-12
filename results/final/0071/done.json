@@ -1,0 +1,16 @@
+{
+  "label": "0071",
+  "drug_name": "ZM447439",
+  "n_cells": 679,
+  "n_genes": 1066,
+  "folds": 5,
+  "mlp_seeds": 5,
+  "ridge_alphas": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+  ],
+  "status": "complete"
+}

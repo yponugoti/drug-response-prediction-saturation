@@ -1,0 +1,186 @@
+raw_target,mapped_genes,status,note
+,,unresolved,Missing/non-gene target
+ABL,,unresolved,No unambiguous HGNC gene mapping
+"ABL, SRC, Ephrins, PDGFR, KIT",,unresolved,"Unresolved component(s): ABL, EPHRINS, PDGFR"
+"ADRA1A, ADRB1",ADRA1A;ADRB1,mapped_multi,All components resolved
+AKT1,AKT1,mapped_exact,Exact gene symbol
+"AKT1, AKT, AKT3",,unresolved,Unresolved component(s): AKT
+"AKT1, AKT2",AKT1;AKT2,mapped_multi,All components resolved
+"AKT1, AKT2, AKT3",AKT1;AKT2;AKT3,mapped_multi,All components resolved
+"AKT1, AKT2, AKT3, ROCK2",AKT1;AKT2;AKT3;ROCK2,mapped_multi,All components resolved
+AR,AR,mapped_exact,Exact gene symbol
+ATM,ATM,mapped_exact,Exact gene symbol
+ATR,ATR,mapped_exact,Exact gene symbol
+AURKA,AURKA,mapped_exact,Exact gene symbol
+"AURKA, AURKB",AURKA;AURKB,mapped_multi,All components resolved
+"AURKA, AURKB, AURKC, others",,unresolved,Unresolved component(s): OTHERS
+Alkylating agent,,unresolved,No unambiguous HGNC gene mapping
+"Amyloid beta20, Amyloid beta40",,unresolved,"Unresolved component(s): AMYLOID BETA20, AMYLOID BETA40"
+Anthracycline,,unresolved,No unambiguous HGNC gene mapping
+Antimetabolite,,unresolved,No unambiguous HGNC gene mapping
+Antimetabolite (DNA & RNA),,unresolved,"Unresolved component(s): ANTIMETABOLITE (DNA, RNA)"
+"BAZ2A, BAZ2B",BAZ2A;BAZ2B,mapped_multi,All components resolved
+BCL-XL,BCL2L1,mapped_override,Reviewed mapping
+BCL2,BCL2,mapped_exact,Exact gene symbol
+"BCL2,  BCL-XL,  BFL1, MCL1",,unresolved,Unresolved component(s): BFL1
+"BCL2, BCL-XL,  BCL-W, BCL-B, BFL1",,unresolved,"Unresolved component(s): BCL-W, BCL-B, BFL1"
+"BCL2, BCL-XL, BCL-W",,unresolved,Unresolved component(s): BCL-W
+"BCL2, BCL-XL, BCL-W, MCL1",,unresolved,Unresolved component(s): BCL-W
+"BCL2, BCL-XL, MCL1",BCL2;BCL2L1;MCL1,mapped_multi,All components resolved
+BIRC5,BIRC5,mapped_exact,Exact gene symbol
+BRAF,BRAF,mapped_exact,Exact gene symbol
+"BRD2, BRD3, BRD4",BRD2;BRD3;BRD4,mapped_multi,All components resolved
+"BRD2, BRD3, BRD4, BRDT",BRD2;BRD3;BRD4;BRDT,mapped_multi,All components resolved
+BRD4,BRD4,mapped_exact,Exact gene symbol
+BRD9,BRD9,mapped_exact,Exact gene symbol
+"BRPF1, BRPF2, BRPF3",,unresolved,Unresolved component(s): BRPF2
+"BRPF1B, BRPF2",,unresolved,"Unresolved component(s): BRPF1B, BRPF2"
+BTK,BTK,mapped_exact,Exact gene symbol
+Broad spectrum kinase inhibitor,,unresolved,No unambiguous HGNC gene mapping
+CDK1,CDK1,mapped_exact,Exact gene symbol
+"CDK1, CDK2, CDK5, CDK9",CDK1;CDK2;CDK5;CDK9,mapped_multi,All components resolved
+CDK2,CDK2,mapped_exact,Exact gene symbol
+"CDK4, CDK6",CDK4;CDK6,mapped_multi,All components resolved
+CDK9,CDK9,mapped_exact,Exact gene symbol
+"CECR2, BRD2, BRD4, BRD9",BRD2;BRD4;BRD9;CECR2,mapped_multi,All components resolved
+"CHEK1, CHEK2",CHEK1;CHEK2,mapped_multi,All components resolved
+"CHEK1, CHEK2, CDK2",CDK2;CHEK1;CHEK2,mapped_multi,All components resolved
+CP11A,,unresolved,No unambiguous HGNC gene mapping
+CRBN,CRBN,mapped_exact,Exact gene symbol
+DNA alkylating agent,,unresolved,No unambiguous HGNC gene mapping
+DNA crosslinker,,unresolved,No unambiguous HGNC gene mapping
+DNA methyltransferases,,unresolved,No unambiguous HGNC gene mapping
+DNAPK,,unresolved,No unambiguous HGNC gene mapping
+DOT1L,DOT1L,mapped_exact,Exact gene symbol
+DYRK1A,DYRK1A,mapped_exact,Exact gene symbol
+EGFR,EGFR,mapped_exact,Exact gene symbol
+"EGFR, ERBB2",EGFR;ERBB2,mapped_multi,All components resolved
+"EGFR, ERBB2, ERBB3",EGFR;ERBB2;ERBB3,mapped_multi,All components resolved
+EGLN1,EGLN1,mapped_exact,Exact gene symbol
+"EHMT1, EHMT2",EHMT1;EHMT2,mapped_multi,All components resolved
+EP300,EP300,mapped_exact,Exact gene symbol
+"EP300, CBP",,unresolved,Unresolved component(s): CBP
+"ERK1, ERK2",MAPK1;MAPK3,mapped_multi,All components resolved
+"ERK1,ERK2",MAPK1;MAPK3,mapped_multi,All components resolved
+ERK2,MAPK1,mapped_alias,Unambiguous alias
+ESR,,unresolved,No unambiguous HGNC gene mapping
+ESR1,ESR1,mapped_exact,Exact gene symbol
+"ESR1, ESR2",ESR1;ESR2,mapped_multi,All components resolved
+EZH2,EZH2,mapped_exact,Exact gene symbol
+FAK1,,unresolved,No unambiguous HGNC gene mapping
+"FGFR1, FGFR2, FGFR3",FGFR1;FGFR2;FGFR3,mapped_multi,All components resolved
+"FLT3, JAK2, NTRK1, NTRK2, NTRK3",FLT3;JAK2;NTRK1;NTRK2;NTRK3,mapped_multi,All components resolved
+G-quadruplex stabiliser,,unresolved,No unambiguous HGNC gene mapping
+"G9A, GLP",,unresolved,"Unresolved component(s): G9A, GLP"
+GADD34,,unresolved,No unambiguous HGNC gene mapping
+"GSK3A, GSK3B",GSK3A;GSK3B,mapped_multi,All components resolved
+"HDAC inhibitor Class I, IIa, IIb, IV",,unresolved,"Unresolved component(s): HDAC INHIBITOR CLASS I, IIA, IIB, IV"
+"HDAC1, HDAC2, HDAC3, HDAC8",HDAC1;HDAC2;HDAC3;HDAC8,mapped_multi,All components resolved
+"HDAC1, HDAC3",HDAC1;HDAC3,mapped_multi,All components resolved
+"HDAC8, HDAC6, HDAC1",HDAC1;HDAC6;HDAC8,mapped_multi,All components resolved
+HSP90,,unresolved,No unambiguous HGNC gene mapping
+IAP,,unresolved,No unambiguous HGNC gene mapping
+IDH1 (R132H),,unresolved,No unambiguous HGNC gene mapping
+IDH2 R140Q mutant,,unresolved,No unambiguous HGNC gene mapping
+IGF1R,IGF1R,mapped_exact,Exact gene symbol
+"IGF1R, IR",,unresolved,Unresolved component(s): IR
+IGFR1,,unresolved,No unambiguous HGNC gene mapping
+"IKK-1, IKK-2",,unresolved,"Unresolved component(s): IKK-1, IKK-2"
+IRAK4,IRAK4,mapped_exact,Exact gene symbol
+Induces reactive oxygen species,,unresolved,No unambiguous HGNC gene mapping
+Inflammatory related,,unresolved,No unambiguous HGNC gene mapping
+JAK1,JAK1,mapped_exact,Exact gene symbol
+"JAK1, JAK2",JAK1;JAK2,mapped_multi,All components resolved
+"JAK1, JAK2, JAK3",JAK1;JAK2;JAK3,mapped_multi,All components resolved
+"JAK2, JAK3",JAK2;JAK3,mapped_multi,All components resolved
+JNK,,unresolved,No unambiguous HGNC gene mapping
+KDM1,,unresolved,No unambiguous HGNC gene mapping
+"KDM4A, KDM4C, KDM4E, KDM3A, KDM6B",KDM3A;KDM4A;KDM4C;KDM4E;KDM6B,mapped_multi,All components resolved
+KRAS (G12C),,unresolved,No unambiguous HGNC gene mapping
+KSP11,,unresolved,No unambiguous HGNC gene mapping
+LRRK2,LRRK2,mapped_exact,Exact gene symbol
+LSD1,,unresolved,No unambiguous HGNC gene mapping
+MCL1,MCL1,mapped_exact,Exact gene symbol
+MDM2,MDM2,mapped_exact,Exact gene symbol
+"MEK1, MEK2",MAP2K1;MAP2K2,mapped_multi,All components resolved
+MET,MET,mapped_exact,Exact gene symbol
+"MET, ALK, ROS1",ALK;MET;ROS1,mapped_multi,All components resolved
+"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",,unresolved,"Unresolved component(s): TIE2, RON, PDGFR"
+MRCKB_HUMAN,,unresolved,No unambiguous HGNC gene mapping
+MRE11,MRE11,mapped_exact,Exact gene symbol
+MTOR,MTOR,mapped_exact,Exact gene symbol
+MTORC1,MTOR,mapped_alias,Unambiguous alias
+"MTORC1, MTORC2",,unresolved,Unresolved component(s): MTORC2
+Metabolism,,unresolved,No unambiguous HGNC gene mapping
+Microtubule destabiliser,,unresolved,No unambiguous HGNC gene mapping
+Microtubule stabiliser,,unresolved,No unambiguous HGNC gene mapping
+Mutant RAS,,unresolved,No unambiguous HGNC gene mapping
+NAE,,unresolved,No unambiguous HGNC gene mapping
+NAMPT,NAMPT,mapped_exact,Exact gene symbol
+NIK,,unresolved,No unambiguous HGNC gene mapping
+NTRK1,NTRK1,mapped_exact,Exact gene symbol
+"NTRK1, NTRK2, NTRK3",NTRK1;NTRK2;NTRK3,mapped_multi,All components resolved
+"NUAK1, NUAK2",NUAK1;NUAK2,mapped_multi,All components resolved
+"PAK1, PAK2",PAK1;PAK2,mapped_multi,All components resolved
+"PARP1, PARP2",PARP1;PARP2,mapped_multi,All components resolved
+"PDGFR, KIT, VEGFR",,unresolved,"Unresolved component(s): PDGFR, VEGFR"
+"PDGFR, KIT, VEGFR, RAF",,unresolved,"Unresolved component(s): PDGFR, VEGFR, RAF"
+PERK,,unresolved,No unambiguous HGNC gene mapping
+PI3K (beta sparing),,unresolved,No unambiguous HGNC gene mapping
+PI3K (class 1),,unresolved,No unambiguous HGNC gene mapping
+"PI3K (class 1), MTORC1, MTORC2",,unresolved,"Unresolved component(s): PI3K (CLASS 1), MTORC2"
+PI3Kalpha,PIK3CA,mapped_alias,Unambiguous alias
+"PI3Kalpha, PI3Kbeta",PIK3CA;PIK3CB,mapped_multi,All components resolved
+"PI3Kalpha, PI3Kdelta, PI3Kbeta, PI3Kgamma",PIK3CA;PIK3CB;PIK3CD;PIK3CG,mapped_multi,All components resolved
+PI3Kbeta,PIK3CB,mapped_alias,Unambiguous alias
+PI3Kgamma,PIK3CG,mapped_alias,Unambiguous alias
+"PIM1, PIM2, PIM3",PIM1;PIM2;PIM3,mapped_multi,All components resolved
+"PLK1, PLK2, PLK3",PLK1;PLK2;PLK3,mapped_multi,All components resolved
+PMRT5,,unresolved,No unambiguous HGNC gene mapping
+PORCN,PORCN,mapped_exact,Exact gene symbol
+PPM1D,PPM1D,mapped_exact,Exact gene symbol
+PPP1R15B,PPP1R15B,mapped_exact,Exact gene symbol
+"Polybromo 1, SMARCA4, SMARCA2",,unresolved,Unresolved component(s): POLYBROMO 1
+Proteasome,,unresolved,No unambiguous HGNC gene mapping
+"Proteasome, CAPN1",,unresolved,Unresolved component(s): PROTEASOME
+Pyrimidine antimetabolite,,unresolved,No unambiguous HGNC gene mapping
+Pyrimidine synthesis inhibitor,,unresolved,No unambiguous HGNC gene mapping
+"RAC1, RAC2, RAC3",RAC1;RAC2;RAC3,mapped_multi,All components resolved
+RNA helicase A,,unresolved,No unambiguous HGNC gene mapping
+RNA polymerase,,unresolved,No unambiguous HGNC gene mapping
+"ROCK1, ROCK2",ROCK1;ROCK2,mapped_multi,All components resolved
+"RSK, AURKB, PIM1, PIM3",,unresolved,Unresolved component(s): RSK
+"RSK2, RSK1, RSK3",,unresolved,"Unresolved component(s): RSK2, RSK1, RSK3"
+Retinoic acid,,unresolved,No unambiguous HGNC gene mapping
+S6K1,,unresolved,No unambiguous HGNC gene mapping
+SETD8,,unresolved,No unambiguous HGNC gene mapping
+SIR2,,unresolved,No unambiguous HGNC gene mapping
+SMO,SMO,mapped_exact,Exact gene symbol
+"SRC, ABL, TEC",,unresolved,Unresolved component(s): ABL
+SYK,SYK,mapped_exact,Exact gene symbol
+TAF1,TAF1,mapped_exact,Exact gene symbol
+"TBK1, PDK1 (PDPK1), IKK, AURKB, AURKC",,unresolved,"Unresolved component(s): PDK1 (PDPK1), IKK"
+TERT,TERT,mapped_exact,Exact gene symbol
+TGFB1,TGFB1,mapped_exact,Exact gene symbol
+"TGFBR1, ACVR1B, ACVR1C",ACVR1B;ACVR1C;TGFBR1,mapped_multi,All components resolved
+"TNKS1, TNKS2",,unresolved,Unresolved component(s): TNKS1
+TOP1,TOP1,mapped_exact,Exact gene symbol
+TOP2,,unresolved,No unambiguous HGNC gene mapping
+TP53,TP53,mapped_exact,Exact gene symbol
+TP53 activation,,unresolved,No unambiguous HGNC gene mapping
+Telomerase,,unresolved,No unambiguous HGNC gene mapping
+ULK1,ULK1,mapped_exact,Exact gene symbol
+"USP1, UAF1",,unresolved,Unresolved component(s): UAF1
+"USP7, USP47",USP47;USP7,mapped_multi,All components resolved
+"VEGFR, FLT1, FLT2, FLT3, FLT4, KIT, PDGFRB",,unresolved,"Unresolved component(s): VEGFR, FLT2"
+"VEGFR, RET, KIT, PDGFR",,unresolved,"Unresolved component(s): VEGFR, PDGFR"
+VSP34,,unresolved,No unambiguous HGNC gene mapping
+"WEE1, CHEK1",CHEK1;WEE1,mapped_multi,All components resolved
+"WEE1, PLK1",PLK1;WEE1,mapped_multi,All components resolved
+WIP1,,unresolved,No unambiguous HGNC gene mapping
+"XIAP, IAP1, IAP2",,unresolved,"Unresolved component(s): IAP1, IAP2"
+"XIAP, cIAP",,unresolved,Unresolved component(s): CIAP
+anti-oxidant proteins,,unresolved,No unambiguous HGNC gene mapping
+dsDNA break induction,,unresolved,No unambiguous HGNC gene mapping
+"mTORC1, mTORC2",,unresolved,Unresolved component(s): MTORC2
+"p38, JNK2",,unresolved,"Unresolved component(s): P38, JNK2"

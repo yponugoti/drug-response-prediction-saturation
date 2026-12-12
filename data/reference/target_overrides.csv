@@ -1,0 +1,4 @@
+raw_target,action,genes
+HER2,map,ERBB2
+BCL-XL,map,BCL2L1
+MEK1; MEK2,map,MAP2K1;MAP2K2

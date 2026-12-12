@@ -1,0 +1,12 @@
+START graph: matched 1063 STRING proteins for 1066 genes
+{
+  "string_version": "12.0",
+  "min_combined_score": 700,
+  "num_genes": 1066,
+  "mapped_STRING_proteins": 1063,
+  "edges_real": 5625,
+  "edges_rewired": 5625,
+  "degree_preserved": true,
+  "edge_swaps": 28125,
+  "rewiring_changed_edges": true
+}

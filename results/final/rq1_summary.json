@@ -1,0 +1,11 @@
+{
+  "drugs": 132,
+  "mlp_seeds": 5,
+  "median_mlp_minus_ridge_spearman": -0.08019084133341883,
+  "median_difference_95pct_bootstrap_ci": [
+    -0.08580712785924739,
+    -0.06548761804617365
+  ],
+  "paired_wilcoxon_two_sided_p": 2.2393384863081596e-23,
+  "note": "Per-drug MLP scores first average folds and seeds. Spearman measures ordering, whereas RMSE and R2 measure numerical response accuracy."
+}

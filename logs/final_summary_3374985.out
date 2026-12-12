@@ -1,0 +1,17 @@
+       spearman                          rmse                            r2                    
+           mean    median       std      mean    median       std      mean    median       std
+model                                                                                          
+dummy       NaN       NaN       NaN  1.438701  1.419489  0.390972 -0.010096 -0.009004  0.006017
+mlp    0.453660  0.454631  0.095255  1.334800  1.315351  0.271662  0.072460  0.118874  0.214636
+ridge  0.533513  0.540157  0.082825  1.188182  1.212178  0.312565  0.300665  0.299954  0.095693
+{
+  "drugs": 132,
+  "mlp_seeds": 5,
+  "median_mlp_minus_ridge_spearman": -0.08019084133341883,
+  "median_difference_95pct_bootstrap_ci": [
+    -0.08580712785924739,
+    -0.06548761804617365
+  ],
+  "paired_wilcoxon_two_sided_p": 2.2393384863081596e-23,
+  "note": "Per-drug MLP scores first average folds and seeds. Spearman measures ordering, whereas RMSE and R2 measure numerical response accuracy."
+}

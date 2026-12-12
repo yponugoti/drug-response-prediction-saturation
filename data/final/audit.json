@@ -1,0 +1,22 @@
+{
+  "all_drug_names_with_at_least_300_matched_cells": 270,
+  "eligible_fully_mapped_drugs": 132,
+  "excluded_due_to_target_mapping": 138,
+  "lincs_landmarks_requested": 978,
+  "lincs_landmarks_present_in_expression": 978,
+  "missing_lincs_landmarks": [],
+  "fixed_panel_genes": 1066,
+  "graph_subset_drugs": 20,
+  "graph_subset_cdk_hdac_count": 10,
+  "raw_input_files": [
+    "/home/kgadamse/drug-response-project/data/raw/OmicsExpressionProteinCodingGenesTPMLogp1.csv",
+    "/home/kgadamse/drug-response-project/data/raw/Model.csv",
+    "/home/kgadamse/drug-response-project/data/raw/GDSC2_fitted_dose_response_27Oct23.xlsx"
+  ],
+  "seed": 0,
+  "notes": [
+    "Mapping is conservatively automatic unless explicitly overridden.",
+    "Unresolved drug targets excluded, never treated as negative hits.",
+    "Missing expression values retained for train-fold-only imputation."
+  ]
+}

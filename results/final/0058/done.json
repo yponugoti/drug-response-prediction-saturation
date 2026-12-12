@@ -1,0 +1,16 @@
+{
+  "label": "0058",
+  "drug_name": "SGC0946",
+  "n_cells": 683,
+  "n_genes": 1066,
+  "folds": 5,
+  "mlp_seeds": 5,
+  "ridge_alphas": [
+    10000.0,
+    10000.0,
+    10000.0,
+    10000.0,
+    10000.0
+  ],
+  "status": "complete"
+}

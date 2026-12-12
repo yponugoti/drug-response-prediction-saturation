@@ -1,0 +1,16 @@
+{
+  "label": "0068",
+  "drug_name": "Lestaurtinib",
+  "n_cells": 680,
+  "n_genes": 1066,
+  "folds": 5,
+  "mlp_seeds": 5,
+  "ridge_alphas": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0,
+    10000.0
+  ],
+  "status": "complete"
+}

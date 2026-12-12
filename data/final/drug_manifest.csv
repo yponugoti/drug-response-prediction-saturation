@@ -1,0 +1,271 @@
+drug_name,drug_id,n_cells,raw_targets,target_genes,eligible,exclusion_reason,group
+Camptothecin,1003,696,TOP1,TOP1,True,,other
+MK-2206,1053,696,"AKT1, AKT2",AKT1;AKT2,True,,other
+Nutlin-3a (-),1047,696,MDM2,MDM2,True,,other
+PD0325901,1060,696,"MEK1, MEK2",MAP2K1;MAP2K2,True,,other
+Palbociclib,1054,696,"CDK4, CDK6",CDK4;CDK6,True,,CDK_HDAC
+Linsitinib,1510,695,IGF1R,IGF1R,True,,other
+MK-1775,1179,695,"WEE1, PLK1",PLK1;WEE1,True,,other
+Olaparib,1017,695,"PARP1, PARP2",PARP1;PARP2,True,,other
+PD173074,1049,695,"FGFR1, FGFR2, FGFR3",FGFR1;FGFR2;FGFR3,True,,other
+Trametinib,1372,695,"MEK1, MEK2",MAP2K1;MAP2K2,True,,other
+AZD3759,1915,694,EGFR,EGFR,True,,other
+Afatinib,1032,694,"EGFR, ERBB2",EGFR;ERBB2,True,,other
+Alpelisib,1560,694,PI3Kalpha,PIK3CA,True,,other
+Crizotinib,1083,694,"MET, ALK, ROS1",ALK;MET;ROS1,True,,other
+EPZ004777,1237,694,DOT1L,DOT1L,True,,other
+Irinotecan,1088,694,TOP1,TOP1,True,,other
+LGK974,1598,694,PORCN,PORCN,True,,other
+Lapatinib,1558,694,"EGFR, ERBB2",EGFR;ERBB2,True,,other
+MIRA-1,1931,694,TP53,TP53,True,,other
+Sapitinib,1549,694,"EGFR, ERBB2, ERBB3",EGFR;ERBB2;ERBB3,True,,other
+SCH772984,1564,693,"ERK1, ERK2",MAPK1;MAPK3,True,,other
+AZD7762,1022,692,"CHEK1, CHEK2",CHEK1;CHEK2,True,,other
+AZD4547,1786,691,"FGFR1, FGFR2, FGFR3",FGFR1;FGFR2;FGFR3,True,,other
+EPZ5676,1563,691,DOT1L,DOT1L,True,,other
+PLX-4720,1036,691,BRAF,BRAF,True,,other
+SB216763,1025,690,"GSK3A, GSK3B",GSK3A;GSK3B,True,,other
+WEHI-539,1997,690,BCL-XL,BCL2L1,True,,other
+AZD5363,1916,689,"AKT1, AKT2, AKT3, ROCK2",AKT1;AKT2;AKT3;ROCK2,True,,other
+AZD6738,1917,689,ATR,ATR,True,,other
+AZD8186,1918,689,"PI3Kalpha, PI3Kbeta",PIK3CA;PIK3CB,True,,other
+Afuresertib,1912,689,"AKT1, AKT2, AKT3",AKT1;AKT2;AKT3,True,,other
+Buparlisib,1873,689,"PI3Kalpha, PI3Kdelta, PI3Kbeta, PI3Kgamma",PIK3CA;PIK3CB;PIK3CD;PIK3CG,True,,other
+GDC0810,1925,689,"ESR1, ESR2",ESR1;ESR2,True,,other
+GSK2578215A,1927,689,LRRK2,LRRK2,True,,other
+Gefitinib,1010,689,EGFR,EGFR,True,,other
+I-BRD9,1928,689,BRD9,BRD9,True,,other
+KU-55933,1030,689,ATM,ATM,True,,other
+NVP-ADW742,1932,689,IGF1R,IGF1R,True,,other
+P22077,1933,689,"USP7, USP47",USP47;USP7,True,,other
+RO-3306,1052,689,CDK1,CDK1,True,,CDK_HDAC
+Savolitinib,1936,689,MET,MET,True,,other
+Sepantronium bromide,1941,689,BIRC5,BIRC5,True,,other
+Tamoxifen,1199,689,ESR1,ESR1,True,,other
+Ulixertinib,1908,689,"ERK1, ERK2",MAPK1;MAPK3,True,,other
+Venetoclax,1909,689,BCL2,BCL2,True,,other
+Osimertinib,1919,688,EGFR,EGFR,True,,other
+Ribociclib,1632,688,"CDK4, CDK6",CDK4;CDK6,True,,CDK_HDAC
+Wee1 Inhibitor,1046,688,"WEE1, CHEK1",CHEK1;WEE1,True,,other
+GW441756,1023,687,NTRK1,NTRK1,True,,other
+SN-38,1494,687,TOP1,TOP1,True,,other
+Talazoparib,1259,687,"PARP1, PARP2",PARP1;PARP2,True,,other
+Dabrafenib,1373,686,BRAF,BRAF,True,,other
+Erlotinib,1168,686,EGFR,EGFR,True,,other
+BIBR-1532,2043,685,TERT,TERT,True,,other
+VX-11e,2096,685,ERK2,MAPK1,True,,other
+AT13148,2170,684,AKT1,AKT1,True,,other
+MK-8776,2046,684,"CHEK1, CHEK2, CDK2",CDK2;CHEK1;CHEK2,True,,CDK_HDAC
+PFI-1,2173,683,BRD4,BRD4,True,,other
+SGC0946,2177,683,DOT1L,DOT1L,True,,other
+Rapamycin,1084,682,MTORC1,MTOR,True,,other
+Alisertib,1051,681,AURKA,AURKA,True,,other
+JQ1,2172,681,"BRD2, BRD3, BRD4, BRDT",BRD2;BRD3;BRD4;BRDT,True,,other
+Lenalidomide,1020,681,CRBN,CRBN,True,,other
+Selumetinib,1062,681,"MEK1, MEK2",MAP2K1;MAP2K2,True,,other
+Serdemetan,1133,681,MDM2,MDM2,True,,other
+VE821,2111,681,ATR,ATR,True,,other
+Veliparib,1018,681,"PARP1, PARP2",PARP1;PARP2,True,,other
+Vismodegib,1033,681,SMO,SMO,True,,other
+Lestaurtinib,1024,680,"FLT3, JAK2, NTRK1, NTRK2, NTRK3",FLT3;JAK2;NTRK1;NTRK2;NTRK3,True,,other
+Rucaparib,1175,680,"PARP1, PARP2",PARP1;PARP2,True,,other
+Refametinib,1014,679,"MEK1, MEK2",MAP2K1;MAP2K2,True,,other
+ZM447439,1050,679,"AURKA, AURKB",AURKA;AURKB,True,,other
+SB590885,1061,678,BRAF,BRAF,True,,other
+EHT-1864,1069,677,"RAC1, RAC2, RAC3",RAC1;RAC2;RAC3,True,,other
+GNE-317,1926,677,PI3Kalpha,PIK3CA,True,,other
+AGK2,2039,675,"BAZ2A, BAZ2B",BAZ2A;BAZ2B,True,,other
+CCT007093,1067,675,PPM1D,PPM1D,True,,other
+Temsirolimus,1016,665,MTOR,MTOR,True,,other
+BI-2536,1086,660,"PLK1, PLK2, PLK3",PLK1;PLK2;PLK3,True,,other
+Ruxolitinib,1507,650,"JAK1, JAK2",JAK1;JAK2,True,,other
+Uprosertib,1553,650,"AKT1, AKT2, AKT3",AKT1;AKT2;AKT3,True,,other
+Entinostat,1593,647,"HDAC1, HDAC3",HDAC1;HDAC3,True,,CDK_HDAC
+AZ960,1250,646,"JAK2, JAK3",JAK2;JAK3,True,,other
+Mirin,1048,646,MRE11,MRE11,True,,other
+Niraparib,1177,646,"PARP1, PARP2",PARP1;PARP2,True,,other
+IWP-2,1576,645,PORCN,PORCN,True,,other
+CZC24832,1615,643,PI3Kgamma,PIK3CG,True,,other
+Entospletinib,1630,643,SYK,SYK,True,,other
+I-BET-762,1624,643,"BRD2, BRD3, BRD4",BRD2;BRD3;BRD4,True,,other
+OTX015,1626,643,"BRD2, BRD3, BRD4",BRD2;BRD3;BRD4,True,,other
+PCI-34051,1621,643,"HDAC8, HDAC6, HDAC1",HDAC1;HDAC6;HDAC8,True,,CDK_HDAC
+PRT062607,1631,643,SYK,SYK,True,,other
+RVX-208,1625,643,BRD4,BRD4,True,,other
+VE-822,1613,643,ATR,ATR,True,,other
+WZ4003,1614,643,"NUAK1, NUAK2",NUAK1;NUAK2,True,,other
+Wnt-C59,1622,643,PORCN,PORCN,True,,other
+Dinaciclib,1180,642,"CDK1, CDK2, CDK5, CDK9",CDK1;CDK2;CDK5;CDK9,True,,CDK_HDAC
+GSK343,1627,642,EZH2,EZH2,True,,other
+LY2109761,1852,641,TGFB1,TGFB1,True,,other
+Ibrutinib,1799,640,BTK,BTK,True,,other
+MIM1,1996,564,MCL1,MCL1,True,,other
+UMI-77,1939,564,MCL1,MCL1,True,,other
+A-366,2157,561,"EHMT1, EHMT2",EHMT1;EHMT2,True,,other
+CPI-637,2158,561,EP300,EP300,True,,other
+CT7033-2,2149,561,"KDM4A, KDM4C, KDM4E, KDM3A, KDM6B",KDM3A;KDM4A;KDM4C;KDM4E;KDM6B,True,,other
+AZD1332,1463,542,"NTRK1, NTRK2, NTRK3",NTRK1;NTRK2;NTRK3,True,,other
+AZD5153,1706,542,BRD4,BRD4,True,,other
+AZD5438,1401,542,CDK2,CDK2,True,,CDK_HDAC
+CDK9_5038,1709,542,CDK9,CDK9,True,,CDK_HDAC
+CDK9_5576,1708,542,CDK9,CDK9,True,,CDK_HDAC
+ERK_2440,1713,542,"ERK1,ERK2",MAPK1;MAPK3,True,,other
+ERK_6604,1714,542,"ERK1,ERK2",MAPK1;MAPK3,True,,other
+IRAK4_4710,1716,542,IRAK4,IRAK4,True,,other
+JAK1_8709,1718,542,JAK1,JAK1,True,,other
+JAK_8517,1739,542,"JAK1, JAK2",JAK1;JAK2,True,,other
+AZD1208,1449,541,"PIM1, PIM2, PIM3",PIM1;PIM2;PIM3,True,,other
+PAK_5339,1730,541,"PAK1, PAK2",PAK1;PAK2,True,,other
+TAF1_5496,1732,541,TAF1,TAF1,True,,other
+ULK1_4989,1733,541,ULK1,ULK1,True,,other
+AZD5991,1720,539,MCL1,MCL1,True,,other
+BDILV000379a,1586,539,"BAZ2A, BAZ2B",BAZ2A;BAZ2B,True,,other
+Bromosporine,1581,539,"CECR2, BRD2, BRD4, BRD9",BRD2;BRD4;BRD9;CECR2,True,,other
+GSK2110183B,1778,539,"AKT1, AKT2, AKT3",AKT1;AKT2;AKT3,True,,other
+GSK2276186C,1777,539,"JAK1, JAK2, JAK3",JAK1;JAK2;JAK3,True,,other
+GSK2830371A,1782,539,PPM1D,PPM1D,True,,other
+GSK626616AC,1779,539,DYRK1A,DYRK1A,True,,other
+LMB_AB1,1783,539,"ADRA1A, ADRB1",ADRA1A;ADRB1,True,,other
+LMB_AB3,1785,539,PPP1R15B,PPP1R15B,True,,other
+LMP744,1843,539,TOP1,TOP1,True,,other
+Romidepsin,1817,539,"HDAC1, HDAC2, HDAC3, HDAC8",HDAC1;HDAC2;HDAC3;HDAC8,True,,CDK_HDAC
+Topotecan,1808,539,TOP1,TOP1,True,,other
+Daporinad,1248,399,NAMPT,NAMPT,True,,other
+MG-132,1862,697,"Proteasome, CAPN1",,False,"Proteasome, CAPN1 [unresolved]",other
+5-Fluorouracil,1073,696,Antimetabolite (DNA & RNA),,False,Antimetabolite (DNA & RNA) [unresolved],other
+Staurosporine,1034,696,Broad spectrum kinase inhibitor,,False,Broad spectrum kinase inhibitor [unresolved],other
+Docetaxel,1007,695,Microtubule stabiliser,,False,Microtubule stabiliser [unresolved],other
+Navitoclax,1011,695,"BCL2, BCL-XL, BCL-W",,False,"BCL2, BCL-XL, BCL-W [unresolved]",other
+Oxaliplatin,1089,695,DNA alkylating agent,,False,DNA alkylating agent [unresolved],other
+Pictilisib,1058,695,PI3K (class 1),,False,PI3K (class 1) [unresolved],other
+GSK1904529A,1093,694,"IGF1R, IR",,False,"IGF1R, IR [unresolved]",other
+Luminespib,1559,694,HSP90,,False,HSP90 [unresolved],other
+Taselisib,1561,694,PI3K (beta sparing),,False,PI3K (beta sparing) [unresolved],other
+Temozolomide,1375,694,DNA alkylating agent,,False,DNA alkylating agent [unresolved],other
+Gemcitabine,1190,693,Pyrimidine antimetabolite,,False,Pyrimidine antimetabolite [unresolved],other
+Fulvestrant,1200,692,ESR,,False,ESR [unresolved],other
+Dasatinib,1079,691,"ABL, SRC, Ephrins, PDGFR, KIT",,False,"ABL, SRC, Ephrins, PDGFR, KIT [unresolved]",other
+Axitinib,1021,690,"PDGFR, KIT, VEGFR",,False,"PDGFR, KIT, VEGFR [unresolved]",other
+Vorinostat,1012,690,"HDAC inhibitor Class I, IIa, IIb, IV",,False,"HDAC inhibitor Class I, IIa, IIb, IV [unresolved]",other
+AGI-5198,1913,689,IDH1 (R132H),,False,IDH1 (R132H) [unresolved],other
+BMS-536924,1091,689,"IGF1R, IR",,False,"IGF1R, IR [unresolved]",other
+Bortezomib,1191,689,Proteasome,,False,Proteasome [unresolved],other
+Cediranib,1922,689,"VEGFR, FLT1, FLT2, FLT3, FLT4, KIT, PDGFRB",,False,"VEGFR, FLT1, FLT2, FLT3, FLT4, KIT, PDGFRB [unresolved]",other
+Cyclophosphamide,1512,689,Alkylating agent,,False,Alkylating agent [unresolved],other
+Dactolisib,1057,689,"PI3K (class 1), MTORC1, MTORC2",,False,"PI3K (class 1), MTORC1, MTORC2 [unresolved]",other
+Doramapimod,1042,689,"p38, JNK2",,False,"p38, JNK2 [unresolved]",other
+Epirubicin,1511,689,Anthracycline,,False,Anthracycline [unresolved],other
+Ipatasertib,1924,689,"AKT1, AKT, AKT3",,False,"AKT1, AKT, AKT3 [unresolved]",other
+Paclitaxel,1080,689,Microtubule stabiliser,,False,Microtubule stabiliser [unresolved],other
+Sorafenib,1085,689,"PDGFR, KIT, VEGFR, RAF",,False,"PDGFR, KIT, VEGFR, RAF [unresolved]",other
+Telomerase Inhibitor IX,1930,689,Telomerase,,False,Telomerase [unresolved],other
+YK-4-279,1239,689,RNA helicase A,,False,RNA helicase A [unresolved],other
+ABT737,1910,688,"BCL2, BCL-XL,  BCL-W, BCL-B, BFL1",,False,"BCL2, BCL-XL,  BCL-W, BCL-B, BFL1 [unresolved]",other
+OSI-027,1594,688,"MTORC1, MTORC2",,False,"MTORC1, MTORC2 [unresolved]",other
+Pevonedistat,1529,688,NAE,,False,NAE [unresolved],other
+WIKI4,1940,688,"TNKS1, TNKS2",,False,"TNKS1, TNKS2 [unresolved]",other
+Nilotinib,1013,687,ABL,,False,ABL [unresolved],other
+Avagacestat,1072,686,"Amyloid beta20, Amyloid beta40",,False,"Amyloid beta20, Amyloid beta40 [unresolved]",other
+Vinorelbine,2048,686,Microtubule destabiliser,,False,Microtubule destabiliser [unresolved],other
+AZ6102,2109,685,"TNKS1, TNKS2",,False,"TNKS1, TNKS2 [unresolved]",other
+Foretinib,2040,685,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR",,False,"MET, KDR, TIE2, VEGFR3/FLT4, RON, PDGFR, FGFR1, EGFR [unresolved]",other
+GSK591,2110,684,PMRT5,,False,PMRT5 [unresolved],other
+JNK Inhibitor VIII,1043,684,JNK,,False,JNK [unresolved],other
+LJI308,2107,684,"RSK2, RSK1, RSK3",,False,"RSK2, RSK1, RSK3 [unresolved]",other
+Pyridostatin,2044,684,G-quadruplex stabiliser,,False,G-quadruplex stabiliser [unresolved],other
+AMG-319,2045,683,PI3K (beta sparing),,False,PI3K (beta sparing) [unresolved],other
+BMS-754807,2171,681,"IGF1R, IR",,False,"IGF1R, IR [unresolved]",other
+Bosutinib,1019,681,"SRC, ABL, TEC",,False,"SRC, ABL, TEC [unresolved]",other
+Motesanib,1029,681,"VEGFR, RET, KIT, PDGFR",,False,"VEGFR, RET, KIT, PDGFR [unresolved]",other
+Tanespimycin,1026,681,HSP90,,False,HSP90 [unresolved],other
+NU7441,1038,679,DNAPK,,False,DNAPK [unresolved],other
+Dactinomycin,1911,675,RNA polymerase,,False,RNA polymerase [unresolved],other
+Leflunomide,1578,646,Pyrimidine synthesis inhibitor,,False,Pyrimidine synthesis inhibitor [unresolved],other
+PRIMA-1MET,1131,646,TP53 activation,,False,TP53 activation [unresolved],other
+BMS-345541,1249,645,"IKK-1, IKK-2",,False,"IKK-1, IKK-2 [unresolved]",other
+LCL161,1557,645,"XIAP, IAP1, IAP2",,False,"XIAP, IAP1, IAP2 [unresolved]",other
+XAV939,1268,645,"TNKS1, TNKS2",,False,"TNKS1, TNKS2 [unresolved]",other
+KRAS (G12C) Inhibitor-12,1855,643,KRAS (G12C),,False,KRAS (G12C) [unresolved],other
+MN-64,1854,643,"TNKS1, TNKS2",,False,"TNKS1, TNKS2 [unresolved]",other
+OF-1,1853,643,"BRPF1B, BRPF2",,False,"BRPF1B, BRPF2 [unresolved]",other
+PFI3,1620,643,"Polybromo 1, SMARCA4, SMARCA2",,False,"Polybromo 1, SMARCA4, SMARCA2 [unresolved]",other
+AGI-6780,1634,642,IDH2 R140Q mutant,,False,IDH2 R140Q mutant [unresolved],other
+Picolinici-acid,1635,642,Inflammatory related,,False,Inflammatory related [unresolved],other
+Sabutoclax,1849,642,"BCL2,  BCL-XL,  BFL1, MCL1",,False,"BCL2,  BCL-XL,  BFL1, MCL1 [unresolved]",other
+ML323,1629,640,"USP1, UAF1",,False,"USP1, UAF1 [unresolved]",other
+Methotrexate,1008,638,Antimetabolite,,False,Antimetabolite [unresolved],other
+AZD5582,1617,637,"XIAP, cIAP",,False,"XIAP, cIAP [unresolved]",other
+GSK2606414,1618,637,PERK,,False,PERK [unresolved],other
+Obatoclax Mesylate,1068,587,"BCL2, BCL-XL, BCL-W, MCL1",,False,"BCL2, BCL-XL, BCL-W, MCL1 [unresolved]",other
+Cisplatin,1005,575,DNA crosslinker,,False,DNA crosslinker [unresolved],other
+AZD8055,1059,565,"MTORC1, MTORC2",,False,"MTORC1, MTORC2 [unresolved]",other
+BDP-00009066,1866,564,MRCKB_HUMAN,,False,MRCKB_HUMAN [unresolved],other
+BPD-00008900,1998,564,,,False,no target given,other
+Cytarabine,1006,564,Antimetabolite,,False,Antimetabolite [unresolved],other
+N25720-51-A1,1999,564,,,False,no target given,other
+N27922-53-1,2000,564,,,False,no target given,other
+N29087-69-1,2003,564,,,False,no target given,other
+N30652-18-1,2002,564,,,False,no target given,other
+HKMTI-1-005,2010,562,,,False,no target given,other
+Vinblastine,1004,562,Microtubule destabiliser,,False,Microtubule destabiliser [unresolved],other
+ICL-SIRT078,2011,561,SIR2,,False,SIR2 [unresolved],other
+N-acetyl cysteine,2499,561,Metabolism,,False,Metabolism [unresolved],other
+PBD-288,2145,561,,,False,no target given,other
+POMHEX,2148,561,,,False,no target given,other
+UNC0379,2159,561,SETD8,,False,SETD8 [unresolved],other
+alpha-lipoic acid,2498,561,Metabolism,,False,Metabolism [unresolved],other
+5-azacytidine,2156,560,DNA methyltransferases,,False,DNA methyltransferases [unresolved],other
+GSK-LSD1-2HCl,2154,560,LSD1,,False,LSD1 [unresolved],other
+Mycophenolic acid,2055,558,,,False,no target given,other
+VTP-A,2112,558,,,False,no target given,other
+VTP-B,2113,558,,,False,no target given,other
+ascorbate (vitamin C),2438,556,anti-oxidant proteins,,False,anti-oxidant proteins [unresolved],other
+glutathione,2439,556,anti-oxidant proteins,,False,anti-oxidant proteins [unresolved],other
+UNC0638,2038,555,"G9A, GLP",,False,"G9A, GLP [unresolved]",other
+Bleomycin (50 uM),1378,554,dsDNA break induction,,False,dsDNA break induction [unresolved],other
+GSK2830371,2359,554,WIP1,,False,WIP1 [unresolved],other
+THR-101,2360,554,Mutant RAS,,False,Mutant RAS [unresolved],other
+THR-102,2361,554,Mutant RAS,,False,Mutant RAS [unresolved],other
+THR-103,2362,554,Mutant RAS,,False,Mutant RAS [unresolved],other
+AZD2014,1441,542,"mTORC1, mTORC2",,False,"mTORC1, mTORC2 [unresolved]",other
+VSP34_8731,1734,542,VSP34,,False,VSP34 [unresolved],other
+IGF1R_3801,1738,541,IGFR1,,False,IGFR1 [unresolved],other
+IAP_5620,1428,540,IAP,,False,IAP [unresolved],other
+123138,1824,539,,,False,no target given,other
+123829,1820,539,,,False,no target given,other
+150412,1836,539,,,False,no target given,other
+50869,1826,539,,,False,no target given,other
+615590,1839,539,,,False,no target given,other
+630600,1840,539,,,False,no target given,other
+667880,1829,539,,,False,no target given,other
+720427,1828,539,,,False,no target given,other
+729189,1832,539,,,False,no target given,other
+741909,1833,539,,,False,no target given,other
+743380,1834,539,,,False,no target given,other
+765771,1821,539,,,False,no target given,other
+Acetalax,1803,539,,,False,no target given,other
+BDF00022089a,1585,539,"BRPF1, BRPF2, BRPF3",,False,"BRPF1, BRPF2, BRPF3 [unresolved]",other
+BDOCA000347a,1584,539,"BRPF1, BRPF2, BRPF3",,False,"BRPF1, BRPF2, BRPF3 [unresolved]",other
+BEN,1847,539,,,False,no target given,other
+Bleomycin,1812,539,dsDNA break induction,,False,dsDNA break induction [unresolved],other
+Dacarbazine,1815,539,CP11A,,False,CP11A [unresolved],other
+Elephantin,1835,539,,,False,no target given,other
+Fludarabine,1813,539,Antimetabolite,,False,Antimetabolite [unresolved],other
+GSK-LSD1,1583,539,KDM1,,False,KDM1 [unresolved],other
+GSK2256098C,1776,539,FAK1,,False,FAK1 [unresolved],other
+GSK2801,1580,539,,,False,no target given,other
+GSK3337463A,1780,539,NIK,,False,NIK [unresolved],other
+Gallibiscoquinazole,1830,539,,,False,no target given,other
+L-Oxonoreleagnine,1831,539,,,False,no target given,other
+LMB_AB2,1784,539,GADD34,,False,GADD34 [unresolved],other
+Mitoxantrone,1810,539,TOP2,,False,TOP2 [unresolved],other
+Podophyllotoxin bromide,1825,539,,,False,no target given,other
+SGC-CBP30,1582,539,"EP300, CBP",,False,"EP300, CBP [unresolved]",other
+Sinularin,1838,539,,,False,no target given,other
+Teniposide,1809,539,,,False,no target given,other
+Zoledronate,1802,539,,,False,no target given,other
+776928,1844,538,,,False,no target given,other
+Dihydrorotenone,1827,538,,,False,no target given,other
+Eg5_9814,1712,538,KSP11,,False,KSP11 [unresolved],other
+Nelarabine,1814,538,,,False,no target given,other
+Schweinfurthin A,1845,538,,,False,no target given,other

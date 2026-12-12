@@ -1,0 +1,128 @@
+Run index 7 / 132 for run_final_models.py
+Start 0007: Olaparib, 695 cells, 1066 genes
+0007: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0007: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0007: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0007: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0007: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+Complete 0007: Olaparib
+Run index 15 / 132 for run_final_models.py
+Start 0015: Irinotecan, 694 cells, 1066 genes
+0015: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0015: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0015: fold 3/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+0015: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0015: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+Complete 0015: Irinotecan
+Run index 23 / 132 for run_final_models.py
+Start 0023: EPZ5676, 691 cells, 1066 genes
+0023: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0023: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0023: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0023: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0023: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+Complete 0023: EPZ5676
+Run index 31 / 132 for run_final_models.py
+Start 0031: Buparlisib, 689 cells, 1066 genes
+0031: fold 1/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+0031: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0031: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0031: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0031: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+Complete 0031: Buparlisib
+Run index 39 / 132 for run_final_models.py
+Start 0039: RO-3306, 689 cells, 1066 genes
+0039: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0039: fold 2/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+0039: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0039: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0039: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+Complete 0039: RO-3306
+Run index 47 / 132 for run_final_models.py
+Start 0047: Wee1 Inhibitor, 688 cells, 1066 genes
+0047: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0047: fold 2/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+0047: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0047: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0047: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+Complete 0047: Wee1 Inhibitor
+Run index 55 / 132 for run_final_models.py
+Start 0055: AT13148, 684 cells, 1066 genes
+0055: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0055: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0055: fold 3/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+0055: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0055: fold 5/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+Complete 0055: AT13148
+Run index 63 / 132 for run_final_models.py
+Start 0063: Selumetinib, 681 cells, 1066 genes
+0063: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0063: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0063: fold 3/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+0063: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0063: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+Complete 0063: Selumetinib
+Run index 71 / 132 for run_final_models.py
+Start 0071: ZM447439, 679 cells, 1066 genes
+0071: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0071: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0071: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0071: fold 4/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+0071: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+Complete 0071: ZM447439
+Run index 79 / 132 for run_final_models.py
+Start 0079: Ruxolitinib, 650 cells, 1066 genes
+0079: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0079: fold 2/5 completed (ridge alpha=1000.0, MLP config=(64, 32, 0.001, 0.001))
+0079: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0079: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0079: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+Complete 0079: Ruxolitinib
+Run index 87 / 132 for run_final_models.py
+Start 0087: Entospletinib, 643 cells, 1066 genes
+0087: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0087: fold 2/5 completed (ridge alpha=10000.0, MLP config=(128, 64, 0.0003, 0.001))
+0087: fold 3/5 completed (ridge alpha=10000.0, MLP config=(128, 64, 0.001, 0.001))
+0087: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0087: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+Complete 0087: Entospletinib
+Run index 95 / 132 for run_final_models.py
+Start 0095: Wnt-C59, 643 cells, 1066 genes
+0095: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0095: fold 2/5 completed (ridge alpha=10000.0, MLP config=(128, 64, 0.001, 0.001))
+0095: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0095: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0095: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+Complete 0095: Wnt-C59
+Run index 103 / 132 for run_final_models.py
+Start 0103: CPI-637, 561 cells, 1066 genes
+0103: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0103: fold 2/5 completed (ridge alpha=10000.0, MLP config=(128, 64, 0.0003, 0.001))
+0103: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0103: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0103: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+Complete 0103: CPI-637
+Run index 111 / 132 for run_final_models.py
+Start 0111: ERK_6604, 542 cells, 1066 genes
+0111: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0111: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0111: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0111: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0111: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+Complete 0111: ERK_6604
+Run index 119 / 132 for run_final_models.py
+Start 0119: AZD5991, 539 cells, 1066 genes
+0119: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0119: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0119: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0119: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0119: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+Complete 0119: AZD5991
+Run index 127 / 132 for run_final_models.py
+Start 0127: LMB_AB3, 539 cells, 1066 genes
+0127: fold 1/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.0003, 0.001))
+0127: fold 2/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+0127: fold 3/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0127: fold 4/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.01))
+0127: fold 5/5 completed (ridge alpha=1000.0, MLP config=(128, 64, 0.001, 0.001))
+Complete 0127: LMB_AB3

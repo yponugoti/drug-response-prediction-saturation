@@ -1,0 +1,16 @@
+{
+  "label": "0047",
+  "drug_name": "Wee1 Inhibitor",
+  "n_cells": 688,
+  "n_genes": 1066,
+  "folds": 5,
+  "mlp_seeds": 5,
+  "ridge_alphas": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "0056",
+  "drug_name": "MK-8776",
+  "n_cells": 684,
+  "n_genes": 1066,
+  "folds": 5,
+  "mlp_seeds": 5,
+  "ridge_alphas": [
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0,
+    1000.0
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,16 @@
+{
+  "label": "0048",
+  "drug_name": "GW441756",
+  "n_cells": 687,
+  "n_genes": 1066,
+  "folds": 5,
+  "mlp_seeds": 5,
+  "ridge_alphas": [
+    1000.0,
+    10000.0,
+    10000.0,
+    10000.0,
+    10000.0
+  ],
+  "status": "complete"
+}
